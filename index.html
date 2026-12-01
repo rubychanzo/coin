@@ -72,6 +72,38 @@ nav.bottom button.on { color: var(--fg); font-weight: 700; }
 .fbadge.link { background: #0e7490; }
 .detailbtn { margin-left: auto; margin-right: 6px; font-size: 11.5px; padding: 4px 9px; }
 body.simple .dt { display: none !important; }
+/* 12/01 🧭 오늘 · ⚡ 단타 · 🩸 급등 숏 */
+.dirbar { margin: 8px 12px; padding: 10px 12px; border-radius: 12px; border-left: 6px solid #868e96; background: color-mix(in srgb, #868e96 9%, var(--bg)); }
+.dirbar.long { border-left-color: #2f9e44; background: color-mix(in srgb, #2f9e44 10%, var(--bg)); }
+.dirbar.short { border-left-color: #e03131; background: color-mix(in srgb, #e03131 9%, var(--bg)); }
+.dirbar .dhead { font-size: 17px; margin-bottom: 4px; }
+.dirbar .dwhy { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 6px; }
+.dirbar .dchip { font-size: 12px; padding: 2px 8px; border-radius: 10px; background: color-mix(in srgb, var(--fg) 7%, var(--bg)); }
+.dirbar .dchip.g { color: #2b8a3e; } .dirbar .dchip.b { color: #c92a2a; }
+.dirbar .dlab { font-size: 12.5px; font-weight: 700; margin: 6px 0 3px; }
+.dirbar .dlab.sub { font-weight: 400; color: var(--muted); }
+.dirbar .dcoin { display: block; font-size: 13px; padding: 7px 9px; border-radius: 9px; margin-bottom: 5px; border: 1px solid transparent; cursor: pointer; }
+.dirbar .dcoin.short { background: color-mix(in srgb, #e03131 13%, var(--bg)); border-color: color-mix(in srgb, #e03131 30%, var(--bg)); }
+.dirbar .dcoin.long { background: color-mix(in srgb, #2f9e44 13%, var(--bg)); border-color: color-mix(in srgb, #2f9e44 30%, var(--bg)); }
+.dirbar .dcoin small { display: block; color: var(--muted); }
+.dirbar .dfoot { font-size: 12.5px; margin-top: 6px; }
+.dirbar .dgo { text-decoration: underline; cursor: pointer; }
+@media (prefers-color-scheme: dark) { .dirbar .dchip.g { color: #8ce99a; } .dirbar .dchip.b { color: #ffa8a8; } }
+.xcard { margin: 0 12px 8px; padding: 9px 11px; border-radius: 11px; border: 1px solid var(--line); font-size: 13.5px; line-height: 1.45; }
+.xcard.go-s { border-left: 5px solid #e03131; background: color-mix(in srgb, #e03131 7%, var(--bg)); }
+.xcard.go-l { border-left: 5px solid #2f9e44; background: color-mix(in srgb, #2f9e44 7%, var(--bg)); }
+.xcard .x1 { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.xcard .x1 b { font-size: 15px; }
+.xcard .xg { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4px; margin-top: 6px; }
+.xcard .xg div { padding: 4px 6px; border-radius: 7px; background: color-mix(in srgb, var(--fg) 5%, var(--bg)); }
+.xcard .xg div small { display: block; color: var(--muted); font-size: 11px; }
+.xcard .xg .hit-s { background: color-mix(in srgb, #e03131 25%, var(--bg)); font-weight: 700; }
+.xcard .xg .hit-t { background: color-mix(in srgb, #2f9e44 25%, var(--bg)); font-weight: 700; }
+.xsec { margin: 12px 14px 6px; font-weight: 800; font-size: 14.5px; }
+.xsec small { font-weight: 400; color: var(--muted); }
+.xscore { margin: 0 14px 8px; font-size: 12.5px; color: var(--muted); }
+.xst-go { color: #2b8a3e; font-weight: 700; } .xst-s { color: #c92a2a; font-weight: 700; }
+@media (prefers-color-scheme: dark) { .xst-go { color: #8ce99a; } .xst-s { color: #ffa8a8; } }
 .nowbox { margin: 8px 12px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; }
 .nowbox .nhead { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .nowbox .nhead b { font-size: 15px; }
@@ -227,20 +259,80 @@ footer.disc { padding: 14px; font-size: 11.5px; color: var(--muted); text-align:
 .cbst.ok { background: #dff5e4; color: #14632b; } .cbst.far { background: #ffe9cc; color: #8a4b00; } .cbst.stop { background: #fde0e0; color: #9b1c1c; }
 .nrow.out { opacity: .75; }
 @media (prefers-color-scheme: dark) { .cbst.ok { background: #16351f; color: #8fe0a6; } .cbst.far { background: #3d2a10; color: #ffc27a; } .cbst.stop { background: #3d1616; color: #ff9b9b; } }
+/* 🌤️ 시장 날씨 */
+.wxguide { margin-top: 6px; padding: 8px 10px; border-radius: 10px; font-size: 13px; background: color-mix(in srgb, #868e96 12%, var(--bg)); }
+.wxguide ul { margin: 4px 0 0; padding-left: 18px; } .wxguide li { margin: 3px 0; }
+.wxbar { cursor: pointer; }
+.wxbar { margin-top: 5px; font-size: 12px; display: flex; flex-wrap: wrap; gap: 2px 8px; align-items: center; }
+.wxbar .wxst { font-weight: 700; padding: 0 7px; border-radius: 9px; }
+.wxbar.sun .wxst { background: color-mix(in srgb, #2f9e44 18%, transparent); }
+.wxbar.cloud .wxst { background: color-mix(in srgb, #868e96 20%, transparent); }
+.wxbar.rain .wxst { background: color-mix(in srgb, #1c7ed6 20%, transparent); }
+.wxbar .g { color: #2f9e44; } .wxbar .b { color: #e03131; } .wxbar .n { opacity: .8; }
+.wxbar .muted { opacity: .65; }
+.wxnote { margin: 6px 14px; padding: 6px 10px; border-radius: 8px; font-size: 12.5px; background: color-mix(in srgb, #1c7ed6 11%, var(--bg)); }
+.wxnote.sun { background: color-mix(in srgb, #2f9e44 12%, var(--bg)); }
 </style>
 </head>
 <body>
 <header class="top">
   <div class="toprow">
-    <h1>코인 이평 알리미 <small class="ver">v22</small></h1>
+    <h1>코인 이평 알리미 <small class="ver">v24</small></h1>
     <button id="detailBtn" class="detailbtn"></button>
     <button id="btcChip" title="BTC 차트"><b>BTC</b><span id="btcPx">…</span></button>
+  </div>
+  <div id="wxBar" class="wxbar" hidden></div>
+  <div id="wxGuide" class="wxguide" hidden>
+    <b>🌤️ 시장 날씨 보는 법</b> (매일 오전 9시 뒤 바뀜 · 다시 누르면 닫혀요)
+    <ul>
+      <li><b>☔ 비</b>: 비트코인 한 달 하락 + 200일선 위 알트가 줄어드는 중. 이때 돌파는 한 달 안 +50%가 100개 중 2개뿐. 🟣가 떠도 <b>금액 절반</b>(순위 '최대 금액'에 자동 반영), 기다리는 게 나아요.</li>
+      <li><b>⛅ 흐림</b>: 보통 때. 평소 규칙대로.</li>
+      <li><b>☀️ 맑음</b>: 비트코인 상승·알트 비율 증가·돌파 몰림 중 2개↑. 돌파가 가장 잘 먹히던 때.</li>
+      <li>숫자 색: 초록 = 좋은 쪽, 빨강 = 나쁜 쪽. 빨강이 하나씩 초록으로 바뀌면 분위기가 돌아오는 중이에요.</li>
+      <li>선물 단타에는 상관없어요 (시험해 보니 걸러도 나아지지 않음). 예측·추천 아님.</li>
+    </ul>
   </div>
 </header>
 
 <!-- 보유 -->
-<main class="page" id="p-hold">
+<!-- 🧭 오늘 -->
+<main class="page" id="p-today" hidden>
+  <div id="dirBar" class="dirbar"><span class="muted">방향 계산 중…</span></div>
   <div id="nowBox" class="nowbox"></div>
+</main>
+
+<!-- ⚡ 선물 단타 -->
+<main class="page" id="p-fut" hidden>
+  <div class="bar">
+    <button class="primary" id="flRun">지금 확인</button>
+    <span class="muted small" id="flStatus"></span>
+  </div>
+  <div class="bar" style="padding-top:0;gap:6px;flex-wrap:wrap">
+    <label class="help" style="display:flex;align-items:center;gap:4px;margin:0">자금 <input id="flCap" type="number" inputmode="decimal" placeholder="USDT" style="width:90px;flex:none;padding:5px 7px"></label>
+    <label class="help" style="display:flex;align-items:center;gap:4px;margin:0">한 번 위험 <input id="flRisk" type="number" inputmode="decimal" style="width:52px;flex:none;padding:5px 7px">%</label>
+    <label class="help" style="display:flex;align-items:center;gap:4px;margin:0">동시 <input id="flMaxPos" type="number" inputmode="numeric" style="width:46px;flex:none;padding:5px 7px">자리</label>
+  </div>
+  <div class="err" id="flErr"></div>
+  <div id="flRulesNote" class="xscore"></div>
+  <div id="flList"></div>
+  <p class="help" style="margin:10px 16px">노트북 알리미의 '과거로 시험'에서 통과한 방식만, 바이낸스 선물 거래대금 상위 40코인의 마감된 봉으로 계산해요. 4시간봉 추세와 같은 방향만 써요. 방식은 노트북 알리미 → 보유 코인 → 📱 휴대폰으로 보내기 QR로 받아 와요. 투자 권유 아님.</p>
+</main>
+
+<!-- 🩸 급등 숏 · 🩹 급락 후 롱 -->
+<main class="page" id="p-short" hidden>
+  <div class="bar">
+    <button class="primary" id="shRun">지금 확인</button>
+    <span class="muted small" id="shStatus"></span>
+  </div>
+  <div class="err" id="shErr"></div>
+  <div class="xsec">🩸 급등 숏 <small>(+30%↑ 급등 뒤 고점 1시간봉 윗꼬리 · 6시간 뒤 정리 · 관찰용)</small></div>
+  <div id="shList"></div>
+  <div class="xsec">🩹 급락 후 롱 <small>(24시간 고점 -20%↓ 뒤 아래꼬리 반전 · 손절폭 6%↓ · 동시 2개 · 최대 24시간 · 시험 중)</small></div>
+  <div id="dlList"></div>
+  <p class="help" style="margin:10px 16px">바이낸스 선물에서 24시간 동안 25% 넘게 움직인 코인을 마감된 1시간봉으로 계산해요. 화면을 열 때 10분 넘게 지났으면 다시 계산해요. 넣을 금액은 ⚡ 단타 탭의 자금·한 번 위험 % 기준. 투자 권유 아님.</p>
+</main>
+
+<main class="page" id="p-hold" hidden>
   <div id="rbNote" class="rbnote" hidden></div>
   <div id="hSum"></div>
   <div id="hList"></div>
@@ -295,6 +387,7 @@ footer.disc { padding: 14px; font-size: 11.5px; color: var(--muted); text-align:
       <label class="help" style="display:flex;align-items:center;gap:6px;margin:0">코인 자금 <input id="rkCap" type="number" inputmode="numeric" placeholder="만원" style="width:110px;padding:6px 8px"> 만원</label>
     </div>
     <div id="rkRegime" class="regime" hidden></div>
+    <div id="rkWx" class="wxnote" hidden></div>
     <div class="prog" hidden id="rkProg" style="margin:0 14px 6px"><i></i></div>
     <div class="muted small" style="padding:0 14px 6px" id="rkStatus"></div>
     <div class="err" id="rkErr"></div>
@@ -436,12 +529,10 @@ footer.disc { padding: 14px; font-size: 11.5px; color: var(--muted); text-align:
 </main>
 
 <nav class="bottom">
-  <button data-p="hold"><i>💼</i>보유</button>
-  <button data-p="market"><i>📊</i>시세</button>
-  <button data-p="sig"><i>⚡</i>신호</button>
+  <button data-p="today"><i>🧭</i>오늘</button>
+  <button data-p="fut"><i>⚡</i>단타</button>
+  <button data-p="short"><i>🩸</i>급등숏</button>
   <button data-p="chart"><i>📈</i>차트</button>
-  <button data-p="dart"><i>📢</i>공시</button>
-  <button data-p="flow"><i>💰</i>수급</button>
   <button data-p="set"><i>⚙️</i>설정</button>
 </nav>
 <div class="toast" id="toast" hidden></div>
@@ -1191,7 +1282,7 @@ let futInfoC = null;
 async function futInfo() {
   if (futInfoC && Date.now() - futInfoC.at < 3600e3) return futInfoC.map;
   const j = await bnVia("fapi", "/fapi/v1/exchangeInfo"), map = {};
-  for (const x of j.symbols || []) if (x.contractType === "PERPETUAL" && x.quoteAsset === "USDT" && x.status === "TRADING") map[x.symbol] = { base: x.baseAsset, onboard: x.onboardDate };
+  for (const x of j.symbols || []) if (x.contractType === "PERPETUAL" && x.quoteAsset === "USDT" && x.status === "TRADING") map[x.symbol] = { base: x.baseAsset, onboard: x.onboardDate, coin: !x.underlyingType || x.underlyingType === "COIN" };
   futInfoC = { at: Date.now(), map };
   return map;
 }
@@ -1366,12 +1457,15 @@ function toggleWatch(mkt, sym, name) {
 }
 
 // ---------- 화면 전환 ----------
-let page = store.get("page", "hold");
+let page = store.get("page", "today"); if (!["today", "fut", "short", "chart", "set"].includes(page)) page = "today"; // 12/01 메뉴 정리
 function show(p) {
   page = p; store.set("page", p);
   document.querySelectorAll("main.page").forEach(m => { m.hidden = m.id !== "p-" + p; });
   document.querySelectorAll("nav.bottom button").forEach(b => b.classList.toggle("on", b.dataset.p === p));
   if (p === "hold") { loadHold(); renderNow(); refreshRegime(); nowRefresh(false); }
+  if (p === "today") { renderDir(); renderNow(); refreshRegime(); nowRefresh(false); shortScanP(false); nowAutoScan(); }
+  if (p === "fut") { renderFut(); flLiveP(false); }
+  if (p === "short") { renderShort(); shortScanP(false); }
   if (p === "market") loadMarket();
   if (p === "sig") { renderSignals(); applySMode(); refreshRegime(); }
   if (p === "chart") loadChart();
@@ -1728,7 +1822,7 @@ function regimeBanner(el, text) {
   const on = r && r.down && Date.now() - r.at < 3 * 3600e3;
   el.hidden = !on; el.innerHTML = on ? `📉 비트코인 4시간봉 200선 아래 (${r.gap.toFixed(1)}%) · ${text}` : "";
 }
-function refreshRegime() { btcRegime().then(() => { if (page === "sig") { renderSignals(); if (sMode === "rank") renderRank(); } if (page === "hold") renderNow(); }).catch(() => {}); }
+function refreshRegime() { btcRegime().then(() => { if (page === "sig") { renderSignals(); if (sMode === "rank") renderRank(); } if (page === "hold") renderNow(); if (page === "today") { renderNow(); renderDir(); } }).catch(() => {}); }
 let downAll = store.get("downAll", false);
 function renderSignals() {
   markSeg("#sDir", "d", scanDir);
@@ -2040,7 +2134,7 @@ async function nowRefresh(force) {
   nowRunning = true;
   try {
     for (const t of due) await runRank(t, (d, n) => { const el = $("#nowProg"); if (el) el.textContent = `${NOW_TF[t]} 계산 중… ${d}/${n || "?"}`; });
-  } finally { nowRunning = false; renderNow(); }
+  } finally { nowRunning = false; renderNow(); if (page === "today") renderDir(); }
 }
 // 🏆 종합 순위 (노트북과 같은 점수·같은 ✅ 기준) — 지금 가격은 거래소 전체 시세로
 const CB_DUR = { "5m": 300e3, "1h": 3600e3, "4h": 4 * 3600e3, "1d": 86400e3 };
@@ -2242,6 +2336,11 @@ async function runRank(tfSide, onProg) {
 function renderRank() {
   const c = store.get("rank", null), tf = store.get("rankTf", "4h");
   regimeBanner($("#rkRegime"), "하락장이라 1시간·4시간봉 🟣는 더 작게, 더 조심해서 보세요. 일봉 순위가 상대적으로 나아요.");
+  const wxw = store.get("mktWx", null), wxRain = wxw?.state === "rain", wxSun = wxw?.state === "sun", wxMul = wxRain ? 0.5 : 1;
+  $("#rkWx").className = "wxnote" + (wxSun ? " sun" : "");
+  $("#rkWx").innerHTML = wxRain ? `☔ <b>시장 날씨 비</b> — 과거 2년 이런 때 돌파는 30일 안 +50% 간 경우 2%, 2주 뒤 중간값 -7%였어요. 아래 '최대 금액'을 <b>절반</b>으로 보여줘요.`
+    : wxSun ? `☀️ <b>시장 날씨 맑음</b> — 돌파가 몰리고 알트에 돈이 도는 때예요 (과거 +50% 간 비율이 평소 15%보다 높았음).` : "";
+  $("#rkWx").hidden = !$("#rkWx").innerHTML;
   $("#rkTf").querySelectorAll("button").forEach(b => b.classList.toggle("on", b.dataset.f === tf));
   if (document.activeElement !== $("#rkCap")) $("#rkCap").value = store.get("coinCap", "") || "";
   const cap = (Number(store.get("coinCap", 0)) || 0) * 1e4;
@@ -2249,9 +2348,9 @@ function renderRank() {
   const pct = v => v == null ? "–" : `${v >= 0 ? "+" : ""}${v.toFixed(1)}%`;
   const list = (c?.items || []).filter(x => (rkKind === "all" || (rkKind === "buy" ? x.buy : x.kind === rkKind)) && (!rkLink || x.flowOk));
   $("#rkList").innerHTML = list.length ? list.map(x => {
-    const size = cap && x.stopPct ? cap * 0.015 / Math.abs(x.stopPct / 100) : 0;
+    const size = cap && x.stopPct ? cap * 0.015 / Math.abs(x.stopPct / 100) * wxMul : 0;
     return `<div class="fcard pick ${x.buy ? "buy" : ""} rkrow" data-m="${esc(x.mkt)}" data-s="${esc(x.sym)}" data-n="${esc(x.name)}">
-      <div class="f1"><span class="fbadge ${x.buy ? "buy" : ""}">${x.buy ? "🟣 매수 고려" : x.kind === "near" ? "⏳ 임박" : "👀 지켜보기"} ${x.rank}위</span>${x.flowOk ? '<span class="fbadge link">🔗 체결 수급</span>' : ""}<b>${esc(x.name)}</b><span class="muted small">${esc(EX_LABEL[x.mkt])}${(x.also || []).length ? " · 같이 " + x.also.map(a => EX_LABEL[a.mkt]).join("·") : ""}</span>
+      <div class="f1"><span class="fbadge ${x.buy ? "buy" : ""}">${x.buy ? "🟣 매수 고려" : x.kind === "near" ? "⏳ 임박" : "👀 지켜보기"} ${x.rank}위${x.buy && wxRain ? " ☔" : ""}</span>${x.flowOk ? '<span class="fbadge link">🔗 체결 수급</span>' : ""}<b>${esc(x.name)}</b><span class="muted small">${esc(EX_LABEL[x.mkt])}${(x.also || []).length ? " · 같이 " + x.also.map(a => EX_LABEL[a.mkt]).join("·") : ""}</span>
         <span class="f1r">${fmtPrice(x.price, x.mkt)}</span></div>
       <div class="f2 small"><b>${x.P}선 ${pct(x.gap)}</b>${x.kind === "cross" ? ` · 돌파 ${x.days}봉째<span class="dt"> · 돌파 봉 거래량 ${x.volX ? x.volX.toFixed(1) + "배" : "–"}</span>` : ` · ${x.approach.toFixed(1)}%p 다가옴`}<span class="dt"> · 이평선 기울기 ${pct(x.slope)}</span>
         · <span class="sm">${x.buyShare == null ? "체결 수급 확인 못 함" : x.flowOk ? "🔗 사는 쪽 우세" : x.buyShare < 0.5 ? "파는 쪽 우세" : x.oiChg >= 50 ? "⚠ 선물 과열" : "팽팽"}</span><span class="dt">${x.buyShare == null ? "" : ` (매수 체결 ${(x.buyShare * 100).toFixed(1)}%${x.oiChg != null ? ` · ${x.oiChg >= 50 ? "⚠ " : ""}OI ${pct(x.oiChg)}` : ""}${x.funding != null ? ` · 펀딩 ${(x.funding * 100).toFixed(3)}%` : ""} · ${x.flowSrc})`}</span></div>
@@ -2330,6 +2429,11 @@ function decodeImport(code) {
   return d;
 }
 function applyImport(d) {
+  if (Array.isArray(d.fl)) { // 12/01 노트북에서 보낸 선물 단타 통과 방식
+    store.set("flRules", { at: d.flAt || Date.now(), rows: d.fl.map(x => ({ tf: x[0], s: x[1], dir: x[2], exit: x[3], filter: x[4], avg: +x[5], win: +x[6], n: +x[7] })) });
+    store.set("flLiveP", null);
+    if (!(d.h || []).length && !(d.w || []).length) { toast(`선물 단타 방식 ${d.fl.length}개를 받았어요`); return true; }
+  }
   const hs = (d.h || []).filter(x => EXS.includes(x[0]) && x[3] > 0 && x[4] > 0)
     .map((x, i) => ({ id: `${x[0]}|${x[1]}|${Date.now() + i}`, mkt: x[0], sym: x[1], name: x[2] || x[1], avg: +x[3], qty: +x[4] }));
   const ws = (d.w || []).filter(x => EXS.includes(x[0]));
@@ -2347,20 +2451,336 @@ function applyImport(d) {
   return true;
 }
 $("#iBtn").addEventListener("click", () => {
-  try { if (applyImport(decodeImport($("#iCode").value))) { $("#iCode").value = ""; show("hold"); } }
+  try { if (applyImport(decodeImport($("#iCode").value))) { $("#iCode").value = ""; show("today"); } }
   catch (e) { toast("코드를 읽지 못했어요. 다시 복사해 주세요."); }
 });
+
+// ---------- 🌤️ 시장 날씨 (노트북 알리미와 같은 계산 · 10/24 과거 2년 시험 반영) ----------
+const WX_STABLE = /^(USDC|FDUSD|TUSD|USDP|DAI|EUR|AEUR|EURI|USD1|XUSD|BFUSD|RLUSD|USDE|PAXG|WBTC|WBETH|BNSOL|U)USDT$/;
+const WX_LBL = { sun: "☀️ 맑음", cloud: "⛅ 흐림", rain: "☔ 비" };
+let wxBusy = false;
+function wxJudge(w) {
+  const good = [w.btc30 > 0, w.brChg >= 5, w.cross10 >= 80], bad = [w.btc30 <= 0, w.brChg <= -5, w.cross10 < 40];
+  const g = good.filter(Boolean).length, b = bad.filter(Boolean).length;
+  return { state: w.btc30 <= 0 && w.brChg <= -5 ? "rain" : g >= 2 && b === 0 ? "sun" : "cloud", good, bad };
+}
+function renderWx() {
+  const w = store.get("mktWx", null), bar = $("#wxBar");
+  if (!w) { bar.hidden = !wxBusy; bar.className = "wxbar"; bar.innerHTML = wxBusy ? '<span class="muted">시장 날씨 계산 중… (30초~1분)</span>' : ""; return; }
+  const sg = v => (v >= 0 ? "+" : "") + v.toFixed(1), cls = (g, b) => g ? "g" : b ? "b" : "n", d = new Date(w.day);
+  bar.className = "wxbar " + w.state; bar.hidden = false;
+  bar.innerHTML = `<span class="wxst">${WX_LBL[w.state]}</span><span class="${cls(w.good[0], w.bad[0])}">BTC 30일 ${sg(w.btc30)}%</span>`
+    + `<span class="${cls(w.good[1], w.bad[1])}">200선 위 알트 ${w.br.toFixed(0)}% (2주 ${sg(w.brChg)}%p)</span><span class="${cls(w.good[2], w.bad[2])}">10일 돌파 ${w.cross10}개</span>`
+    + `<span class="muted">${d.getUTCMonth() + 1}/${d.getUTCDate()} 마감${wxBusy ? " · 갱신 중…" : ""} · ❔ 눌러서 보는 법</span>`;
+}
+async function mktWeather() {
+  const DAY = 86400e3, lastClosed = Math.floor(Date.now() / DAY) * DAY - DAY, old = store.get("mktWx", null);
+  if (wxBusy || (old && old.day === lastClosed) || Date.now() - store.get("wxTry", 0) < 20 * 60e3) return;
+  wxBusy = true; store.set("wxTry", Date.now()); renderWx();
+  try {
+    const tk = await binanceGet("/api/v3/ticker/24hr");
+    const syms = tk.filter(t => /USDT$/.test(t.symbol) && !WX_STABLE.test(t.symbol) && t.symbol !== "BTCUSDT" && +t.quoteVolume > 3e5 && +t.count > 0).map(t => t.symbol);
+    const ND = 16, above = Array(ND).fill(0), tot = Array(ND).fill(0), cross = Array(ND).fill(0);
+    let done = 0, idx = 0;
+    await Promise.all(Array.from({ length: 6 }, async () => {
+      while (idx < syms.length) {
+        const s = syms[idx++];
+        try {
+          const k = await binanceGet(`/api/v3/klines?symbol=${s}&interval=1d&limit=${200 + ND + 2}`);
+          const rows = k.filter(r => r[0] <= lastClosed), c = rows.map(r => +r[4]), n = c.length;
+          if (n < 200 + ND + 1 || rows[n - 1][0] !== lastClosed) continue;
+          const ma = i => { let x = 0; for (let j = i - 199; j <= i; j++) x += c[j]; return x / 200; };
+          for (let d = 0; d < ND; d++) { const i = n - 1 - d, up = c[i] > ma(i); tot[d]++; if (up) above[d]++; if (up && c[i - 1] <= ma(i - 1)) cross[d]++; }
+          done++;
+        } catch (_) {}
+      }
+    }));
+    const b = (await binanceGet("/api/v3/klines?symbol=BTCUSDT&interval=1d&limit=240")).filter(r => r[0] <= lastClosed), bc = b.map(r => +r[4]), bn = bc.length;
+    if (done < 100 || bn < 31) throw new Error("자료 부족");
+    const br = above[0] / tot[0] * 100, br14 = above[14] / tot[14] * 100;
+    const w = { at: Date.now(), day: lastClosed, n: done, btc30: (bc[bn - 1] / bc[bn - 31] - 1) * 100, br, brChg: br - br14, cross10: cross.slice(0, 10).reduce((a, x) => a + x, 0) };
+    Object.assign(w, wxJudge(w));
+    if (old && old.state !== w.state) toast(`시장 날씨 ${WX_LBL[old.state]} → ${WX_LBL[w.state]}`);
+    store.set("mktWx", w);
+  } catch (_) {}
+  finally { wxBusy = false; renderWx(); if (page === "today") renderDir(); if (page === "sig" && typeof sMode !== "undefined" && sMode === "rank") renderRank(); }
+}
+
+// ===================== 12/01 휴대폰: 🧭 오늘 · ⚡ 단타 · 🩸 급등 숏 =====================
+const PAGES = ["today", "fut", "short", "chart", "set"];
+const flCfgDef = { cap: "", risk: 1, maxPos: 3, levBtc: 10, levAlt: 5, maxStop: 5 };
+const flCfg = () => ({ ...flCfgDef, ...store.get("flCfg", {}) });
+const usd = v => Math.round(v).toLocaleString("ko-KR");
+const sizeOf = r => { const c = flCfg(); return +c.cap > 0 && r > 0 ? +c.cap * (+c.risk || 1) / r : 0; }; // r = 손절폭 %
+const hmP = t => new Date(t).toLocaleString("ko-KR", { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit", hour12: false });
+const pc = v => `${v >= 0 ? "+" : ""}${v.toFixed(1)}%`;
+async function futMapCoin() { const m = await futInfo(); return m; }
+
+// ---------- 🩸 급등 숏 · 🩹 급락 후 롱 (노트북 알리미와 같은 규칙) ----------
+const SH_PUMP = 0.30, SH_BARS = 6, DL_TH = 0.20, DL_BARS = 24, DL_MAXRISK = 0.06;
+function shortCalcP(k) {
+  const n = k.length; if (n < 60) return null;
+  const c = k.map(x => x.c), h = k.map(x => x.h), l = k.map(x => x.l), o = k.map(x => x.o), r = rsiSeries(c, 14), L = n - 1;
+  const lo24 = i => { let m = Infinity; for (let j = Math.max(0, i - 23); j <= i; j++) m = Math.min(m, l[j]); return m; };
+  const hh24 = i => { let m = 0; for (let j = Math.max(0, i - 23); j <= i; j++) m = Math.max(m, h[j]); return m; };
+  let pumpAt = -1, pumpMax = 0; for (let i = Math.max(30, L - 47); i <= L; i++) { const pm = c[i] / lo24(i) - 1; if (pm >= SH_PUMP && pumpAt < 0) pumpAt = i; pumpMax = Math.max(pumpMax, pm); }
+  if (pumpAt < 0) return null;
+  let wick = null, wi = -1;
+  for (let i = Math.max(pumpAt + 1, L - 5); i <= L; i++) {
+    const rg = h[i] - l[i]; if (!(rg > 0)) continue;
+    if ((c[i] - l[i]) / rg < 0.33 && (h[i] - Math.max(o[i], c[i])) >= 2 * Math.abs(c[i] - o[i]) && h[i] >= hh24(i) * 0.98) {
+      let hi = 0; for (let j = i - 5; j <= i; j++) hi = Math.max(hi, h[j]);
+      let stop = hi * 1.005, risk = (stop - c[i]) / c[i]; if (risk < 0.02) { stop = c[i] * 1.02; risk = 0.02; }
+      if (risk <= 0.15) { wick = { t: k[i].t + 3600e3, entry: c[i], stop, tp: c[i] * (1 - 2 * risk), risk: risk * 100 }; wi = i; }
+    }
+  }
+  if (wick) { // 신호 뒤 봉으로 손절·목표 (같은 봉이면 손절)
+    wick.hit = null;
+    for (let z = wi + 1; z <= L && z <= wi + SH_BARS; z++) { if (h[z] >= wick.stop) { wick.hit = "stop"; break; } if (l[z] <= wick.tp) { wick.hit = "tp"; break; } }
+    if (!wick.hit && L - wi >= SH_BARS) wick.hit = "time";
+  }
+  return { pump: pumpMax * 100, fromHi: (c[L] / hh24(L) - 1) * 100, rsi: r[L], price: c[L], wick };
+}
+function dumpCalcP(k) {
+  const n = k.length; if (n < 40) return null;
+  const c = k.map(x => x.c), h = k.map(x => x.h), l = k.map(x => x.l), o = k.map(x => x.o), L = n - 1;
+  const hh24 = i => { let m = 0; for (let j = Math.max(0, i - 23); j <= i; j++) m = Math.max(m, h[j]); return m; };
+  const ll24 = i => { let m = Infinity; for (let j = Math.max(0, i - 23); j <= i; j++) m = Math.min(m, l[j]); return m; };
+  let ddMax = 0; for (let i = L - 23; i <= L; i++) ddMax = Math.min(ddMax, c[i] / hh24(i) - 1);
+  if (ddMax > -DL_TH) return null;
+  let sig = null, si = -1;
+  for (let i = L - 23; i <= L; i++) {
+    const dd = c[i] / hh24(i) - 1; if (dd > -DL_TH) continue;
+    const rg = h[i] - l[i], body = Math.abs(c[i] - o[i]), lw = Math.min(o[i], c[i]) - l[i];
+    if (!(rg > 0 && (c[i] - l[i]) / rg >= 0.67 && lw >= 2 * body && l[i] <= ll24(i) * 1.005)) continue;
+    const stop = l[i] * 0.995, risk = (c[i] - stop) / c[i];
+    if (risk < 0.005 || risk > DL_MAXRISK) continue;
+    sig = { t: k[i].t + 3600e3, entry: c[i], stop, tp: c[i] + 2 * (c[i] - stop), risk: risk * 100, dd: dd * 100 }; si = i;
+  }
+  if (sig) {
+    sig.hit = null;
+    for (let z = si + 1; z <= L && z <= si + DL_BARS; z++) { if (l[z] <= sig.stop) { sig.hit = "stop"; break; } if (h[z] >= sig.tp) { sig.hit = "tp"; break; } }
+    if (!sig.hit && L - si >= DL_BARS) sig.hit = "time";
+  }
+  return { dd: (c[L] / hh24(L) - 1) * 100, ddMax: ddMax * 100, fromLow: (c[L] / ll24(L) - 1) * 100, price: c[L], sig };
+}
+let shBusy = false;
+async function shortScanP(force) {
+  const st = store.get("shState", null);
+  if (shBusy || (!force && st && Date.now() - st.at < 10 * 60e3)) return;
+  shBusy = true; $("#shErr").textContent = ""; renderShort();
+  try {
+    const info = await futMapCoin(), tk = await bnVia("fapi", "/fapi/v1/ticker/24hr");
+    const pre = tk.filter(x => info[x.symbol]?.coin !== false && info[x.symbol] && +x.quoteVolume >= 3e6 && +x.lowPrice > 0 && +x.highPrice / +x.lowPrice - 1 >= 0.25);
+    const last = Object.fromEntries(tk.map(x => [x.symbol, { p: +x.lastPrice, chg: +x.priceChangePercent }]));
+    const items = [], dumps = []; let idx = 0, done = 0;
+    await Promise.all(Array.from({ length: 3 }, async () => {
+      while (idx < pre.length) {
+        const sym = pre[idx++].symbol;
+        try {
+          const j = await bnVia("fapi", `/fapi/v1/klines?symbol=${sym}&interval=1h&limit=120`);
+          const k = j.map(r => ({ t: r[0], o: +r[1], h: +r[2], l: +r[3], c: +r[4] })).filter(x => x.t + 3600e3 <= Date.now());
+          const lp = last[sym] || {};
+          const a = shortCalcP(k); if (a) { if (a.wick && !a.wick.hit && lp.p) a.wick.nowR = (a.wick.entry - lp.p) / (a.wick.stop - a.wick.entry); items.push({ sym, name: info[sym].base, ...a, live: lp.p, chg24: lp.chg }); }
+          const b = dumpCalcP(k); if (b) { if (b.sig && !b.sig.hit && lp.p) b.sig.nowR = (lp.p - b.sig.entry) / (b.sig.entry - b.sig.stop); dumps.push({ sym, name: info[sym].base, ...b, live: lp.p, chg24: lp.chg }); }
+        } catch (_) {}
+        done++; const el = $("#shStatus"); if (el) el.textContent = `계산 중… ${done}/${pre.length}`;
+      }
+    }));
+    try { const pi = await bnVia("fapi", "/fapi/v1/premiumIndex"); const fm = Object.fromEntries(pi.map(z => [z.symbol, +z.lastFundingRate])); items.forEach(x => { x.funding = fm[x.sym] ?? null; x.squeeze = x.funding != null && x.funding <= -0.0005; }); } catch (_) {}
+    items.sort((a, b) => (b.wick && !b.wick.hit ? 1 : 0) - (a.wick && !a.wick.hit ? 1 : 0) || b.pump - a.pump);
+    dumps.sort((a, b) => (b.sig ? 1 : 0) - (a.sig ? 1 : 0) || a.ddMax - b.ddMax);
+    store.set("shState", { at: Date.now(), scanned: pre.length, items: items.slice(0, 30), dumps: dumps.slice(0, 20) });
+  } catch (e) { $("#shErr").textContent = e.message; }
+  finally { shBusy = false; renderShort(); if (page === "today") renderDir(); }
+}
+const shLive = x => x.wick && !x.wick.hit && Date.now() - x.wick.t < 2 * 3600e3 && !(x.wick.nowR >= 0.5) && !(x.live >= x.wick.stop);
+function dlLiveList(dumps) { return (dumps || []).filter(x => x.sig && !x.sig.hit && Date.now() - x.sig.t < 3 * 3600e3 && !(x.sig.nowR >= 0.5) && !(x.live <= x.sig.stop)).sort((a, b) => a.sig.risk - b.sig.risk).slice(0, 2); }
+function renderShort() {
+  const st = store.get("shState", null);
+  $("#shRun").disabled = shBusy;
+  if (!shBusy) $("#shStatus").textContent = st ? `${hmP(st.at)} 확인 · 급하게 움직인 코인 ${st.scanned}개` : "아직 확인 전";
+  const Rt = R => R == null ? "" : `${R >= 0 ? "+" : ""}${R.toFixed(1)}R`;
+  const amt = r => { const v = sizeOf(r); return v ? `<div><small>넣을 금액</small>${usd(v)} USDT</div>` : `<div><small>넣을 금액</small><span class="muted">단타 탭 자금</span></div>`; };
+  // 급등 숏
+  const items = st?.items || [];
+  $("#shList").innerHTML = items.length ? items.map(x => {
+    const w = x.wick, go = shLive(x);
+    const s = !w ? '<span class="muted">윗꼬리 나올 때까지 기다리기</span>' : w.hit === "tp" ? '<span class="xst-go">🎯 목표 도달</span>' : w.hit === "stop" ? '<span class="xst-s">❌ 손절</span>' : w.hit === "time" ? '<span class="muted">⌛ 6시간 끝</span>'
+      : go ? '<span class="xst-s">✅ 숏 고려</span>' : `<span class="muted">⏳ 진행 중 ${Rt(w.nowR)}${w.nowR >= 0.5 ? " · 들어가긴 늦음" : ""}</span>`;
+    return `<div class="xcard ${go ? "go-s" : ""}" data-s="${esc(x.sym)}" data-n="${esc(x.name)}"><div class="x1"><span><b>${esc(x.name)}</b> <small class="muted">급등 ${pc(x.pump)} · 24h ${x.chg24 != null ? pc(x.chg24) : "–"} · 고점 ${pc(x.fromHi)}</small></span>${s}</div>
+      ${x.squeeze ? '<div class="xst-s" style="font-size:12px">⚠ 숏 몰림(펀딩 -0.05%↓) · 튈 수 있음</div>' : ""}
+      ${w ? `<div class="xg"><div><small>진입</small>${fmtPrice(w.entry, "binancef")}</div><div class="${w.hit === "stop" ? "hit-s" : ""}"><small>손절 (+${w.risk.toFixed(1)}%)</small>${fmtPrice(w.stop, "binancef")}</div><div class="${w.hit === "tp" ? "hit-t" : ""}"><small>목표</small>${fmtPrice(w.tp, "binancef")}</div><div><small>신호 봉</small>${hmP(w.t)}</div>${go ? amt(w.risk) : ""}</div>` : ""}</div>`;
+  }).join("") : `<div class="nempty" style="margin:0 14px">${shBusy ? "계산 중…" : st ? "지금 +30%↑ 급등한 선물 코인이 없어요." : "지금 확인을 눌러 주세요."}</div>`;
+  // 급락 후 롱
+  const dumps = st?.dumps || [], liveIds = new Set(dlLiveList(dumps).map(x => x.sym));
+  $("#dlList").innerHTML = dumps.length ? dumps.map(x => {
+    const s0 = x.sig, fresh = s0 && !s0.hit && Date.now() - s0.t < 3 * 3600e3 && !(s0.nowR >= 0.5), go = s0 && liveIds.has(x.sym);
+    const s = !s0 ? '<span class="muted">반전 봉 기다림</span>' : s0.hit === "tp" ? '<span class="xst-go">🎯 목표 도달</span>' : s0.hit === "stop" ? '<span class="xst-s">❌ 손절</span>' : s0.hit === "time" ? '<span class="muted">⌛ 24시간 끝</span>'
+      : go ? '<span class="xst-go">✅ 롱 고려 · 공지·뉴스 확인 뒤</span>' : fresh ? '<span class="muted">동시 신호 많음 · 넘김</span>' : `<span class="muted">⏳ 진행 중 ${Rt(s0.nowR)}${s0.nowR >= 0.5 ? " · 늦음" : ""}</span>`;
+    return `<div class="xcard ${go ? "go-l" : ""}" data-s="${esc(x.sym)}" data-n="${esc(x.name)}"><div class="x1"><span><b>${esc(x.name)}</b> <small class="muted">고점 대비 ${pc(x.ddMax)} · 저점에서 ${pc(x.fromLow)}</small></span>${s}</div>
+      ${s0 ? `<div class="xg"><div><small>진입</small>${fmtPrice(s0.entry, "binancef")}</div><div class="${s0.hit === "stop" ? "hit-s" : ""}"><small>손절 (-${s0.risk.toFixed(1)}%)</small>${fmtPrice(s0.stop, "binancef")}</div><div class="${s0.hit === "tp" ? "hit-t" : ""}"><small>목표 (+${(s0.risk * 2).toFixed(1)}%)</small>${fmtPrice(s0.tp, "binancef")}</div><div><small>신호 봉</small>${hmP(s0.t)}</div>${go ? amt(s0.risk) : ""}</div>` : ""}</div>`;
+  }).join("") : `<div class="nempty" style="margin:0 14px">${st ? "지금 24시간 고점 대비 -20%↓ 빠진 선물 코인이 없어요." : ""}</div>`;
+}
+$("#shRun").addEventListener("click", () => shortScanP(true));
+$("#p-short").addEventListener("click", e => { const c = e.target.closest(".xcard[data-s]"); if (!c) return; C.cur = { mkt: "binancef", sym: c.dataset.s, name: c.dataset.n }; C.tf = "1h"; store.set("chartCur", C.cur); store.set("chartTf", C.tf); show("chart"); });
+
+// ---------- ⚡ 선물 단타 (노트북 futlab.js와 같은 계산 · 방식은 노트북에서 QR로 받음) ----------
+const FL_FEE = 0.14, FL_SL = 1.5, FL_TP = { s: 2, l: 4 }, FL_TRAIL = 2.5;
+const FL_STRATS = { trend: "추세 눌림", brk: "돌파 + 거래량 2배", brkAny: "돌파 + 거래량 2배", engulf: "꼬리+장악 반전", rsi: "RSI 되돌림", fund: "펀딩비 쏠림 반대" };
+const FL_MS = { "4h": 4 * 3600e3, "1h": 3600e3, "15m": 900e3, "5m": 300e3 };
+function flPrep(k) {
+  const n = k.length, c = k.map(x => x.c), h = k.map(x => x.h), l = k.map(x => x.l), o = k.map(x => x.o), v = k.map(x => x.v);
+  const e20 = emaSeries(c, 20), e50 = emaSeries(c, 50), e200 = emaSeries(c, 200), rsi = rsiSeries(c, 14);
+  const atr = new Array(n).fill(NaN); let a = 0;
+  for (let i = 1; i < n; i++) { const tr = Math.max(h[i] - l[i], Math.abs(h[i] - c[i - 1]), Math.abs(l[i] - c[i - 1])); a = i < 15 ? (a * (i - 1) + tr) / i : (a * 13 + tr) / 14; atr[i] = a; }
+  const vavg = new Array(n).fill(NaN); let vs = 0;
+  for (let i = 0; i < n; i++) { vs += v[i]; if (i >= 20) vs -= v[i - 20]; if (i >= 20) vavg[i] = (vs - v[i]) / 19; }
+  return { n, c, h, l, o, v, e20, e50, e200, rsi, atr, vavg, t: k.map(x => x.t) };
+}
+function flSignal(P, s, i) {
+  const { c, h, l, o, v, e20, e50, e200, rsi, vavg } = P;
+  if (i < 210) return 0;
+  if (s === "trend") {
+    if (e50[i] > e200[i] && c[i] > e200[i] && l[i] <= e20[i] && c[i] > e20[i] && c[i] > o[i] && c[i - 1] > e20[i - 1] * 0.995) return 1;
+    if (e50[i] < e200[i] && c[i] < e200[i] && h[i] >= e20[i] && c[i] < e20[i] && c[i] < o[i] && c[i - 1] < e20[i - 1] * 1.005) return -1;
+    return 0;
+  }
+  if (s === "brk" || s === "brkAny") {
+    if (!(v[i] >= 2 * vavg[i])) return 0;
+    let hh = -Infinity, ll = Infinity; for (let z = i - 20; z < i; z++) { hh = Math.max(hh, h[z]); ll = Math.min(ll, l[z]); }
+    if (c[i] > hh && (s === "brkAny" || c[i] > e200[i])) return 1;
+    if (c[i] < ll && (s === "brkAny" || c[i] < e200[i])) return -1;
+    return 0;
+  }
+  if (s === "engulf") {
+    const ba = o[i - 1] - c[i - 1], bb = c[i] - o[i];
+    if (ba > 0 && (c[i - 1] - l[i - 1]) >= ba && bb > ba && c[i] > o[i - 1]) return 1;
+    const ua = c[i - 1] - o[i - 1], ub = o[i] - c[i];
+    if (ua > 0 && (h[i - 1] - c[i - 1]) >= ua && ub > ua && c[i] < o[i - 1]) return -1;
+    return 0;
+  }
+  if (s === "rsi") { if (rsi[i - 1] < 25 && rsi[i] >= 25) return 1; if (rsi[i - 1] > 75 && rsi[i] <= 75) return -1; return 0; }
+  return 0; // 펀딩 방식은 휴대폰에서 안 봄
+}
+function flHtfAt(P4) { return t => { let lo = 0, hi = P4.n - 1, a = -1; while (lo <= hi) { const m = (lo + hi) >> 1; if (P4.t[m] + 4 * 3600e3 <= t) { a = m; lo = m + 1; } else hi = m - 1; } if (a < 200) return 0; return P4.e50[a] > P4.e200[a] && P4.c[a] > P4.e200[a] ? 1 : P4.e50[a] < P4.e200[a] && P4.c[a] < P4.e200[a] ? -1 : 0; }; }
+function flMaxLev(stopPct, cap) { return Math.max(1, Math.min(cap || 10, Math.floor(100 / (stopPct * 1.25)))); }
+const flKl = k => k.map(r => ({ t: r[0], o: +r[1], h: +r[2], l: +r[3], c: +r[4], v: +r[5] }));
+let flBusyP = false;
+async function flLiveP(force) {
+  const rules = (store.get("flRules", null)?.rows || []).filter(r => r.filter === "htf" || r.filter === "both");
+  const st = store.get("flLiveP", null);
+  if (flBusyP || !rules.length || (!force && st && Date.now() - st.at < 5 * 60e3)) { renderFut(); return; }
+  flBusyP = true; $("#flErr").textContent = ""; renderFut();
+  try {
+    const info = await futMapCoin(), tk = await bnVia("fapi", "/fapi/v1/ticker/24hr");
+    const syms = tk.filter(x => info[x.symbol] && info[x.symbol].coin !== false && !WX_STABLE.test(x.symbol)).sort((a, b) => +b.quoteVolume - +a.quoteVolume).slice(0, 40).map(x => x.symbol);
+    const last = Object.fromEntries(tk.map(x => [x.symbol, +x.lastPrice]));
+    const tfs = [...new Set(rules.map(r => r.tf))], cfg = flCfg(), sigs = [];
+    let idx = 0, done = 0;
+    await Promise.all(Array.from({ length: 3 }, async () => {
+      while (idx < syms.length) {
+        const sym = syms[idx++];
+        try {
+          const P4 = flPrep(flKl(await bnVia("fapi", `/fapi/v1/klines?symbol=${sym}&interval=4h&limit=300`)).filter(x => x.t + FL_MS["4h"] <= Date.now()));
+          const htfAt = flHtfAt(P4);
+          for (const tf of tfs) {
+            const P = tf === "4h" ? P4 : flPrep(flKl(await bnVia("fapi", `/fapi/v1/klines?symbol=${sym}&interval=${tf}&limit=300`)).filter(x => x.t + FL_MS[tf] <= Date.now()));
+            for (let i = P.n - 1; i >= 0 && P.t[i] + FL_MS[tf] > Date.now() - 6 * 3600e3; i--) for (const r of rules.filter(x => x.tf === tf)) {
+              const d = flSignal(P, r.s, i); if (!d || (d > 0 ? "L" : "S") !== r.dir) continue;
+              const tc = P.t[i] + FL_MS[tf];
+              if (tf !== "4h" && htfAt(tc) !== d) continue; // 4시간봉 추세와 같은 방향만
+              if (sigs.some(y => y.sym === sym && y.tf === tf && y.dir === r.dir && y.t === tc)) continue;
+              const e = P.c[i], a = P.atr[i], tpMul = r.exit === "long" ? FL_TP.l : r.exit === "short" ? FL_TP.s : null;
+              const stop = e - d * FL_SL * a, tp = tpMul ? e + d * tpMul * a : null, stopPct = FL_SL * a / e * 100;
+              let hit = null; // 신호 뒤 봉으로 손절·목표
+              for (let z = i + 1; z < P.n; z++) { if (d > 0 ? P.l[z] <= stop : P.h[z] >= stop) { hit = "stop"; break; } if (tp && (d > 0 ? P.h[z] >= tp : P.l[z] <= tp)) { hit = "tp"; break; } }
+              const lv = last[sym], nowR = lv ? d * (lv - e) / (FL_SL * a) : null;
+              sigs.push({ sym, name: info[sym].base, tf, s: r.s, dir: r.dir, t: tc, entry: e, stop, tp, stopPct, exit: r.exit, avg: r.avg, win: r.win, n: r.n, hit, nowR, live: lv,
+                lev: flMaxLev(stopPct, /^(BTC|ETH)USDT$/.test(sym) ? cfg.levBtc : cfg.levAlt), trail: FL_TRAIL * a });
+            }
+          }
+        } catch (_) {}
+        done++; const el = $("#flStatus"); if (el) el.textContent = `계산 중… ${done}/${syms.length}`;
+      }
+    }));
+    sigs.sort((a, b) => b.t - a.t);
+    store.set("flLiveP", { at: Date.now(), sigs: sigs.slice(0, 40) });
+  } catch (e) { $("#flErr").textContent = e.message; }
+  finally { flBusyP = false; renderFut(); }
+}
+function renderFut() {
+  const R = store.get("flRules", null), rules = (R?.rows || []).filter(r => r.filter === "htf" || r.filter === "both"), st = store.get("flLiveP", null), cfg = flCfg();
+  for (const [id, k] of [["#flCap", "cap"], ["#flRisk", "risk"], ["#flMaxPos", "maxPos"]]) if (document.activeElement !== $(id)) $(id).value = cfg[k];
+  $("#flRun").disabled = flBusyP || !rules.length;
+  if (!flBusyP) $("#flStatus").textContent = st ? `${hmP(st.at)} 확인` : "";
+  $("#flRulesNote").innerHTML = !R ? '❗ 아직 노트북에서 받은 방식이 없어요. 노트북 알리미 → 💼 보유 코인 → 📱 휴대폰으로 보내기 QR을 찍으면 통과한 방식이 들어와요.'
+    : !rules.length ? `노트북 시험(${hmP(R.at)})에서 4시간봉 추세와 같은 방향으로 통과한 방식이 없어요 → 지금은 단타 신호를 내지 않아요.`
+    : `쓰는 방식 (노트북 시험 ${hmP(R.at)}): ` + rules.map(r => `${r.tf} ${r.dir === "L" ? "롱" : "숏"} ${FL_STRATS[r.s] || r.s} (평균 ${r.avg >= 0 ? "+" : ""}${(+r.avg).toFixed(2)}R · ${r.n}번)`).join(" · ");
+  const sigs = st?.sigs || [], recent = sigs.filter(x => !x.hit && Date.now() - x.t < 3600e3 * (x.tf === "4h" ? 4 : 1) + 600e3 && !(x.nowR >= 0.5) && x.stopPct <= cfg.maxStop);
+  const goIds = new Set(recent.slice(0, +cfg.maxPos || 3).map(x => x.sym + x.t));
+  $("#flList").innerHTML = !rules.length ? "" : sigs.length ? sigs.map(x => {
+    const go = goIds.has(x.sym + x.t), size = sizeOf(x.stopPct), L = x.dir === "L";
+    const s = x.hit === "tp" ? '<span class="xst-go">🎯 목표 도달</span>' : x.hit === "stop" ? '<span class="xst-s">❌ 손절</span>' : go ? `<span class="${L ? "xst-go" : "xst-s"}">✅ ${L ? "롱" : "숏"} 고려</span>` : `<span class="muted">${x.nowR != null ? `지금 ${x.nowR >= 0 ? "+" : ""}${x.nowR.toFixed(1)}R` : "지난 신호"}${x.stopPct > cfg.maxStop ? " · 손절폭 큼" : ""}</span>`;
+    return `<div class="xcard ${go ? (L ? "go-l" : "go-s") : ""}" data-s="${esc(x.sym)}" data-n="${esc(x.name)}"><div class="x1"><span><b>${esc(x.name)}</b> <small class="muted">${L ? "롱" : "숏"} · ${x.tf} · ${FL_STRATS[x.s] || x.s}</small></span>${s}</div>
+      <div class="xg"><div><small>진입</small>${fmtPrice(x.entry, "binancef")}</div><div class="${x.hit === "stop" ? "hit-s" : ""}"><small>손절 (${x.stopPct.toFixed(2)}%)</small>${fmtPrice(x.stop, "binancef")}</div><div class="${x.hit === "tp" ? "hit-t" : ""}"><small>${x.tp ? "목표" : "따라 올리는 손절"}</small>${x.tp ? fmtPrice(x.tp, "binancef") : `고점에서 ${fmtPrice(x.trail, "binancef")}`}</div>
+      <div><small>신호 봉 마감</small>${hmP(x.t)}</div><div><small>최대 레버리지</small>${x.lev}배</div><div><small>넣을 금액</small>${size ? `${usd(size)} USDT<br><small>증거금 ${usd(size / x.lev)}</small>` : '<span class="muted">자금 입력</span>'}</div></div></div>`;
+  }).join("") : `<div class="nempty" style="margin:0 14px">${flBusyP ? "계산 중…" : st ? "최근 6시간 안에 뜬 단타 신호가 없어요." : "지금 확인을 눌러 주세요."}</div>`;
+}
+$("#flRun").addEventListener("click", () => flLiveP(true));
+for (const [id, k] of [["#flCap", "cap"], ["#flRisk", "risk"], ["#flMaxPos", "maxPos"]]) $(id).addEventListener("change", e => { store.set("flCfg", { ...store.get("flCfg", {}), [k]: Number(e.target.value) || (k === "cap" ? "" : flCfgDef[k]) }); renderFut(); renderShort(); if (page === "today") renderDir(); });
+$("#p-fut").addEventListener("click", e => { const c = e.target.closest(".xcard[data-s]"); if (!c) return; C.cur = { mkt: "binancef", sym: c.dataset.s, name: c.dataset.n }; C.tf = "1h"; store.set("chartCur", C.cur); store.set("chartTf", C.tf); show("chart"); });
+
+// ---------- 🧭 오늘의 방향 (노트북 알리미와 같은 판정) ----------
+//   시장 날씨 + 비트코인 4시간봉 200선 + 비트코인 일봉 200선 → 합 +2↑ 롱 · -2↓ 숏 · 그 밖 쉬거나 작게
+function renderDir() {
+  const el = $("#dirBar"); if (!el) return;
+  const w = store.get("mktWx", null), br = store.get("btcRegime", null), cfg = flCfg();
+  const wx = w ? w.state : null, p1 = wx === "sun" ? 1 : wx === "rain" ? -1 : 0;
+  const p2 = br?.down == null ? 0 : br.down ? -1 : 1, p3 = br?.downD == null ? 0 : br.downD ? -1 : 1;
+  const sc = p1 + p2 + p3, dir = sc >= 2 ? "long" : sc <= -2 ? "short" : "wait";
+  const chip = (pt, t) => `<span class="dchip ${pt > 0 ? "g" : pt < 0 ? "b" : ""}">${t}</span>`;
+  const st = store.get("shState", null), shorts = (st?.items || []).filter(shLive).sort((a, b) => a.wick.risk - b.wick.risk), dlongs = dlLiveList(st?.dumps);
+  let longs = []; try { longs = phoneCombo().rows.filter(x => x.verified && x.total >= 8 && x.status !== "broken" && x.status !== "hot").slice(0, 5); } catch (_) {}
+  const amt = r => { const v = sizeOf(r); return v ? ` · ${usd(v)} USDT` : ""; };
+  const cS = x => `<a class="dcoin short" data-m="binancef" data-s="${esc(x.sym)}" data-n="${esc(x.name)}">🩸 숏 <b>${esc(x.name)}</b><small>진입 ${fmtPrice(x.wick.entry, "binancef")} · 손절 ${fmtPrice(x.wick.stop, "binancef")} (+${x.wick.risk.toFixed(1)}%)${amt(x.wick.risk)} · 6시간 안 정리</small></a>`;
+  const cD = x => `<a class="dcoin long" data-m="binancef" data-s="${esc(x.sym)}" data-n="${esc(x.name)}">🩹 롱 <b>${esc(x.name)}</b><small>진입 ${fmtPrice(x.sig.entry, "binancef")} · 손절 ${fmtPrice(x.sig.stop, "binancef")} (-${x.sig.risk.toFixed(1)}%)${amt(x.sig.risk)} · 공지·뉴스 확인 뒤</small></a>`;
+  const cL = x => `<a class="dcoin long" data-m="${esc(x.mkt)}" data-s="${esc(x.sym)}" data-n="${esc(x.name)}">🟢 <b>${esc(x.name)}</b><small>${esc(x.verified || "")}</small></a>`;
+  const first = dir === "long" ? longs.map(cL) : dir === "short" ? shorts.slice(0, 4).map(cS) : [...shorts.slice(0, 2).map(cS), ...longs.slice(0, 2).map(cL)];
+  const second = dir === "long" ? shorts.slice(0, 2).map(cS) : dlongs.map(cD);
+  const head = { long: "🟢 지금은 <b>롱</b> 쪽", short: "🔴 지금은 <b>숏</b> 쪽", wait: "⚪ 지금은 <b>쉬거나 작게</b>" }[dir];
+  const go = (p, t) => `<a class="dgo" data-go="${p}">${t}</a>`;
+  const look = { long: `볼 곳: 아래 지금 볼 것 · ${go("fut", "⚡ 단타")} | 숏은 ${go("short", "🩸 급등숏")}만 작게`, short: `볼 곳: ${go("short", "🩸 급등숏")} | 롱은 ${go("short", "🩹 급락 후 롱")}만 작게 · 🟣 매수는 쉬는 때`, wait: `볼 곳: 확실한 것만 · ${go("short", "🩸 급등숏")}·${go("short", "🩹 급락 후 롱")} 둘 다 작게` }[dir];
+  const money = +cfg.cap > 0 ? `한 번 손절 한도 <b>${usd(+cfg.cap * (+cfg.risk || 1) / 100)} USDT</b> (자금 ${usd(+cfg.cap)} × ${cfg.risk}%) · 동시에 <b>${cfg.maxPos}자리</b>까지` : `${go("fut", "⚡ 단타 탭에서 자금을 넣으면")} 넣을 금액이 나와요`;
+  const wxT = { sun: "☀️ 맑음", cloud: "⛅ 흐림", rain: "☔ 비" }[wx] || "날씨 ?";
+  el.className = "dirbar " + dir;
+  el.innerHTML = `<div class="dhead">${head}</div><div class="dwhy">${chip(p1, "시장 " + wxT)}${chip(p2, "비트 4시간 " + (br?.down == null ? "?" : br.down ? "↓" : "↑"))}${chip(p3, "비트 일봉 " + (br?.downD == null ? "?" : br.downD ? "↓" : "↑"))}</div>`
+    + (first.length ? `<div class="dlab">지금 고려할 코인</div>${first.join("")}` : `<div class="dlab">${shBusy ? "급등숏 계산 중…" : dir === "short" ? "🩸 급등 숏 신호 아직 없음 · 윗꼬리 나올 때까지 기다리기" : dir === "long" ? "🟢 후보 아직 없음 · 기다리기" : "지금 신호 뜬 코인 없음 · 쉬기"}</div>`)
+    + (second.length ? `<div class="dlab sub">작게만</div>${second.join("")}` : "")
+    + `<div class="dfoot">${look}</div><div class="dfoot">${money}</div>`
+    + `<div class="dfoot muted">${st ? `급등숏 ${hmP(st.at)} 확인` : ""}</div>`;
+}
+$("#dirBar").addEventListener("click", e => {
+  const g = e.target.closest(".dgo"); if (g) { show(g.dataset.go); return; }
+  const c = e.target.closest(".dcoin"); if (!c) return;
+  C.cur = { mkt: c.dataset.m, sym: c.dataset.s, name: c.dataset.n }; C.tf = "1h"; store.set("chartCur", C.cur); store.set("chartTf", C.tf); show("chart");
+});
+// 지금 볼 것이 쓰는 꼬리+장악 신호: ⚡ 신호 탭이 없어졌으니 1시간 넘게 지났으면 알아서 스캔
+function nowAutoScan() { const sc = store.get("scan", null); if (typeof scanning !== "undefined" && !scanning && (!sc || Date.now() - (sc.at || 0) > 60 * 60e3)) { try { scan().then(() => { if (page === "today") { renderNow(); renderDir(); } }).catch(() => {}); } catch (_) {} } }
 
 // ---------- 시작 ----------
 (function start() {
   if (location.hash.startsWith("#import=")) {
     const code = location.hash.slice(1);
     history.replaceState(null, "", location.pathname + location.search); // 주소창에서 지움
-    try { if (applyImport(decodeImport(code))) page = "hold"; } catch (_) { toast("가져오기 코드를 읽지 못했어요"); }
+    try { if (applyImport(decodeImport(code))) page = "today"; } catch (_) { toast("가져오기 코드를 읽지 못했어요"); }
   }
   applyDetail();
   show(page);
   loadBtc();
+  renderWx(); mktWeather();
+  $("#wxBar").addEventListener("click", () => { $("#wxGuide").hidden = !$("#wxGuide").hidden; });
+  $("#wxGuide").addEventListener("click", () => { $("#wxGuide").hidden = true; });
   // 화면이 켜져 있을 때만 새로고침
   setInterval(() => {
     if (document.hidden) return;
@@ -2368,8 +2788,9 @@ $("#iBtn").addEventListener("click", () => {
     if (page === "market") loadMarket();
     if (page === "hold") loadHold();
     if (page === "chart") loadChart(true);
+    if (page === "today") renderDir();
   }, 20e3);
-  document.addEventListener("visibilitychange", () => { if (!document.hidden) { loadBtc(); if (page !== "sig" && page !== "set") show(page); } });
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) { loadBtc(); mktWeather(); if (page !== "sig" && page !== "set") show(page); } });
 })();
 </script>
 </body>
